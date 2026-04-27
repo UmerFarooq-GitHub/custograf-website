@@ -1,0 +1,92 @@
+{
+  "brand": {
+    "name": "Custograf",
+    "tagline": "Premium customized printing & branding",
+    "whatsappNumberE164": "923336774427"
+  },
+   "categories": [
+    {
+      "slug": "acrylic-laser",
+      "title": "Acrylic & Laser-Cut Products",
+      "subtitle": "Nameplates, signage, desk items, wall logos, custom shapes",
+      "image": "/images/categories/acrylic-laser.png"
+    },
+    {
+      "slug": "awards-souvenirs",
+      "title": "Awards, Badges & Souvenirs",
+      "subtitle": "Shields, medals, badges, trophies, plaques, lapel pins",
+      "image": "/images/categories/awards-souvenirs.png"
+    },
+    {
+      "slug": "packaging-labels",
+      "title": "Packaging & Labels",
+      "subtitle": "Product boxes, sleeves, tags, stickers, custom packaging",
+      "image": "/images/categories/packaging-labels.png"
+    },
+    {
+      "slug": "paper-stationery",
+      "title": "Paper & Stationery Printing",
+      "subtitle": "Business cards, flyers, brochures, invoices, bill books",
+      "image": "/images/categories/paper-stationery.png"
+    },
+    {
+      "slug": "merchandise-apparel",
+      "title": "Merchandise & Apparel",
+      "subtitle": "T-shirts, caps, hoodies, mugs, bottles, tote bags",
+      "image": "/images/categories/merchandise-apparel.png"
+    },
+    {
+      "slug": "large-format-signage",
+      "title": "Large Format & Signage",
+      "subtitle": "Panaflex, vinyl, one-way vision, backdrops, standees",
+      "image": "/images/categories/large-format-signage.png"
+    }
+  ],
+  "products": [
+  {
+    "slug": "acrylic-desk-name-plate",
+    "categorySlug": "acrylic-laser",
+    "title": "Acrylic Desk Name Plate",
+    "shortDesc": "Premium desk plate with UV print / vinyl + laser-cut finish",
+    "description": "Custom acrylic desk name plates for offices and reception. Share your text/logo on WhatsApp for proof. Price depends on size, thickness and finish.",
+    "currency": "PKR",
+    "basePrice": 1200,
+    "images": ["/images/products/acrylic-desk-name-plate.png"],
+    "variants": {
+      "size": ["8x2 in", "10x3 in", "12x4 in"],
+      "thickness": ["3mm", "5mm", "8mm"],
+      "finish": ["Gloss", "Matte", "Frosted"]
+    }
+  },
+  {
+    "slug": "acrylic-wall-logo",
+    "categorySlug": "acrylic-laser",
+    "title": "Acrylic Wall Logo / Reception Sign",
+    "shortDesc": "Laser-cut logo for office, shop or studio wall",
+    "description": "Wall logos cut from acrylic with optional standoffs and mounting. Provide your logo file on WhatsApp.",
+    "currency": "PKR",
+    "basePrice": 3500,
+    "images": ["/images/products/acrylic-wall-logo.jpg"],
+    "variants": {
+      "size": ["12 in", "18 in", "24 in"],
+      "thickness": ["3mm", "5mm"],
+      "finish": ["Black", "White", "Gold", "Silver"]
+    }
+  },
+  {
+    "slug": "acrylic-qr-standee",
+    "categorySlug": "acrylic-laser",
+    "title": "Acrylic QR / Menu Standee",
+    "shortDesc": "Table standee for payments, menus, Instagram/WhatsApp QR",
+    "description": "Acrylic standees for restaurants and shops. Send your QR + branding on WhatsApp.",
+    "currency": "PKR",
+    "basePrice": 900,
+    "images": ["/images/products/acrylic-qr-standee.jpg"],
+    "variants": {
+      "size": ["4x6 in", "5x7 in", "6x8 in"],
+      "thickness": ["3mm", "5mm"],
+      "finish": ["Clear", "Frosted", "Black"]
+    }
+  }
+]
+}
